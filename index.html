@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invest Dashboard</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #0b0b0b;
+        color: white;
+    }
+
+    .container {
+        padding: 20px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .top-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar h1 {
+        margin: 0;
+    }
+
+    .icons {
+        display: flex;
+        gap: 15px;
+        color: #ccc;
+    }
+
+    .balance {
+        text-align: center;
+        margin: 30px 0;
+    }
+
+    .balance h2 {
+        font-size: 36px;
+        margin: 10px 0;
+    }
+
+    .green {
+        color: #00ff88;
+    }
+
+    .btn-group {
+        display: flex;
+        gap: 10px;
+    }
+
+    .btn {
+        flex: 1;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .btn-add {
+        background-color: #1db954;
+    }
+
+    .btn-withdraw {
+        border: 1px solid #444;
+    }
+
+    .section-title {
+        margin: 25px 0 10px;
+        font-size: 14px;
+        color: #aaa;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .blue { background: linear-gradient(135deg, #3a7bd5, #3a60d5); }
+    .orange { background: linear-gradient(135deg, #ff8c00, #ff5e00); }
+    .dark-card {
+        border: 1px solid #555;
+    }
+
+    .account {
+        margin-top: 20px;
+        background: #111;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        margin: 10px 0;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+        <h1>Invest</h1>
+        <div class="icons">
+            <span>👤</span>
+            <span>⚙️</span>
+        </div>
+    </div>
+
+    <div class="balance">
+        <p>YOUR TOTAL WEALTH IN USD</p>
+        <h2>$165,760.00</h2>
+        <p class="green">+$0.00 (+0.00%)</p>
+    </div>
+
+    <div class="btn-group">
+        <div class="btn btn-add">+ Add money</div>
+        <div class="btn btn-withdraw">⬇ Withdraw</div>
+    </div>
+
+    <div class="section-title">Quick Actions</div>
+
+    <div class="grid">
+        <div class="card blue">💰 Add Funds</div>
+        <div class="card blue">🔄 Withdraw</div>
+        <div class="card orange">📊 Profit Cycle</div>
+        <div class="card dark-card">🤖 AI Settings</div>
+    </div>
+
+    <div class="account">
+        <h4>ACCOUNT BALANCE</h4>
+
+        <div class="row">
+            <span>Available Balance</span>
+            <span class="green">$164,000.00</span>
+        </div>
+
+        <div class="row">
+            <span>Testing Balance</span>
+            <span>$1,760.00</span>
+        </div>
+
+        <div class="row">
+            <span>Total Value</span>
+            <span class="green">$331,520.00</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
